@@ -6,7 +6,7 @@
 
 ---
 
-- 🌱 Currently exploring **Cloud Technologies, AI Workflows, and Modern Data Engineering**
+- 🌱 Currently exploring **Cloud Technologies, AI Workflows, Modern Data Engineering and Data Analysis**
 - 🚀 Building **scalable data pipelines, data-driven applications, and software solutions**
 - 📊 Passionate about **analytics, visualization, and transforming data into actionable insights**
 - 🤝 Open to collaborating on **open-source projects and innovative tech solutions**
