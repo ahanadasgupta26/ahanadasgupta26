@@ -36,11 +36,6 @@
 
 ---
 
---## 📈 Contribution Activity
-
---![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ahanadasgupta26&theme=github-dark&hide_border=true)
----
-
 ## 🌐 Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/ahana-dasgupta-332270284)
